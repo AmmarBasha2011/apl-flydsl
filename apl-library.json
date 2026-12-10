@@ -3,7 +3,7 @@
  "package": "flydsl",
  "version": "1.0.0",
  "title": "مكتبة flydsl للغة APL",
- "description": "مكتبة flydsl للغة APL. كلمات عربية للغة APL تلف حزمة flydsl.",
+ "description": "لغة مخصّصة لجبر التخطيط على ROCm بأسماء عربية: معمارية الجهاز وسعة الذاكرة المشتركة.",
  "entry": "flydsl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
